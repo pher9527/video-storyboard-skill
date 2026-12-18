@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+
+# local test clips, frames and outputs
+_test/
+storyboard_work/
+*.storyboard_work/
