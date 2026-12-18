@@ -33,9 +33,12 @@
 
 ## 安装
 
-### 1. 准备环境
+### 1. 获取仓库与环境
 
 ```bash
+git clone https://github.com/pher9527/video-storyboard-skill.git
+cd video-storyboard-skill
+
 # 需要 Python 3.9+
 pip install -r requirements.txt
 # 另外安装 ffmpeg，并确保 ffmpeg 在 PATH 中
