@@ -156,6 +156,6 @@ python scripts/video_storyboard.py export storyboard.csv --format xlsx --out sto
 ## 依赖
 
 - Python 3.9+
-- ffmpeg（PATH / `FFMPEG_PATH` / `--ffmpeg`）
+- ffmpeg（PATH / `FFMPEG_PATH` / `--ffmpeg`；`pip install imageio-ffmpeg` 可作为后备）
 - Pillow（联系表与抽帧缩略图）
 - openpyxl（仅 XLSX 导出需要）

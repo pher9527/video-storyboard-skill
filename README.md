@@ -41,8 +41,8 @@ cd video-storyboard-skill
 
 # 需要 Python 3.9+
 pip install -r requirements.txt
-# 另外安装 ffmpeg，并确保 ffmpeg 在 PATH 中
-# 或用环境变量 FFMPEG_PATH / --ffmpeg 指定可执行文件
+# requirements 已包含 imageio-ffmpeg，会自带 ffmpeg 后备；
+# 也可以使用系统 ffmpeg：加入 PATH，或用 FFMPEG_PATH / --ffmpeg 指定
 ```
 
 ### 2. 作为 Agent Skill 安装
@@ -175,7 +175,7 @@ Agent 视觉复核（看联系表 + t-0.1 / t / t+0.1 抽帧）
 ## 依赖
 
 - Python 3.9+
-- ffmpeg
+- ffmpeg（系统安装，或 `pip install imageio-ffmpeg` 后备）
 - Pillow（`analyze` / `frame`）
 - openpyxl（仅 XLSX 导出）
 
